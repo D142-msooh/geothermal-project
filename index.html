@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geothermal Energy website</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <h1>Geothermal Energy Process</h1>
+
+  <div class="buttons">
+    <button onclick="showStep(1)">Step 1: Heat</button>
+    <button onclick="showStep(2)">Step 2: Steam</button>
+    <button onclick="showStep(3)">Step 3: Turbine</button>
+    <button onclick="showStep(4)">Step 4: Electricity</button>
+  </div>
+
+  <div class="image-container">
+    <img id="stepImage" src="" alt="Click a step to view" />
+    <p id="caption"></p>
+  </div>
+
+  <section id="facts-section">
+    <h2>Facts about Geothermal Energy</h2>
+    <div id="fact-list"></div>
+
+    <h3>Add New Fact</h3>
+    <form id="fact-form">
+      <input type="text" id="fact-text" placeholder="Enter new fact" required>
+      <button type="submit">Add Fact</button>
+    </form>
+
+    <h3>Update Fact</h3>
+    <form id="update-form">
+      <input type="number" id="update-id" placeholder="Fact ID" required>
+      <input type="text" id="update-text" placeholder="New fact text" required>
+      <button type="submit">Update Fact</button>
+    </form>
+  </section>
+
+  <script src="index.js"></script>
+</body>
+</html>

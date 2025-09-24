@@ -1,0 +1,6 @@
+{
+  "facts": [
+    { "id": 1, "text": "Geothermal energy comes from the Earth's heat." },
+    { "id": 2, "text": "Steam from hot water spins turbines." }
+  ]
+}
